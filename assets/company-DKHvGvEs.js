@@ -1,4 +1,4 @@
-import{$n as e,Br as t,Cr as n,Et as r,Fr as i,Gr as a,Kr as o,La as s,Ln as c,Lr as l,Lt as u,Mn as d,Nr as f,Pr as p,Pt as m,Qn as h,Rr as g,Sr as _,St as v,Tr as y,Ur as b,Wn as x,Wt as S,Xn as C,Yn as w,Zn as T,er as ee,fn as E,ha as D,ii as O,jr as k,mn as A,ni as j,nr as te,qt as ne,sr as M,tr as re,vn as ie,wr as ae,wt as N,yn as oe}from"./TopBar-BwLfmeEd.js";import{t as P}from"./defineProperty-BbfpZ9Tg.js";var se=`
+import{$n as e,Br as t,Cr as n,Et as r,Fr as i,Gr as a,Kr as o,La as s,Ln as c,Lr as l,Lt as u,Mn as d,Nr as f,Pr as p,Pt as m,Qn as h,Rr as g,Sr as _,St as v,Tr as y,Ur as b,Wn as x,Wt as S,Xn as C,Yn as w,Zn as T,er as ee,fn as E,ha as D,ii as O,jr as k,mn as A,ni as j,nr as te,qt as ne,sr as M,tr as re,vn as ie,wr as ae,wt as N,yn as oe}from"./TopBar-Dto5dyQR.js";import{t as P}from"./defineProperty-BbfpZ9Tg.js";var se=`
 const ENC_MAGIC = [0x45, 0x42, 0x4b, 0x45, 0x4e, 0x43, 0x30, 0x31];
 const ENC_HEADER_LEN = 41;
 const STORE_KEYS = ['customers', 'items', 'estimates', 'payments', 'purchases', 'journals', 'staff', 'deletedBills', 'stockAdjustments'];
