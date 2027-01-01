@@ -27,6 +27,12 @@ Download the latest installers from the **[Releases page](https://github.com/cod
 - **Windows Desktop Installer**: `EstimateBook-Setup-vX.Y.Z.exe` *(with automatic updates)* or `EstimateBook-Portable-vX.Y.Z.exe`
 - **Windows Shared Printer Bridge**: `EstimateBook-Windows-Printer-Bridge-vX.Y.Z.zip`
 
+## Windows Desktop Startup Preview
+
+<p align="center">
+  <img src="./assets/desktop-splash-demo.gif" alt="EstiPro Windows Desktop Startup Screen Preview" width="80%" />
+</p>
+
 ## Optional Paid Add-On — Tally Merge
 
 <p align="center">
